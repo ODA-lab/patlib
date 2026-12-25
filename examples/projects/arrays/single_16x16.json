@@ -1,0 +1,4869 @@
+{
+  "name": "single_16x16",
+  "transducers": [
+    {
+      "id": 0,
+      "position": [
+        -0.075,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 1,
+      "position": [
+        -0.065,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "position": [
+        -0.055,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "position": [
+        -0.045,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "position": [
+        -0.035,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "position": [
+        -0.025,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "position": [
+        -0.015,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "position": [
+        -0.005,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "position": [
+        0.005,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 9,
+      "position": [
+        0.015,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 10,
+      "position": [
+        0.025,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 11,
+      "position": [
+        0.035,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 12,
+      "position": [
+        0.045,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 13,
+      "position": [
+        0.055,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 14,
+      "position": [
+        0.065,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 15,
+      "position": [
+        0.075,
+        -0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 16,
+      "position": [
+        -0.075,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 17,
+      "position": [
+        -0.065,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 18,
+      "position": [
+        -0.055,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 19,
+      "position": [
+        -0.045,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 20,
+      "position": [
+        -0.035,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 21,
+      "position": [
+        -0.025,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 22,
+      "position": [
+        -0.015,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 23,
+      "position": [
+        -0.005,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 24,
+      "position": [
+        0.005,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 25,
+      "position": [
+        0.015,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 26,
+      "position": [
+        0.025,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 27,
+      "position": [
+        0.035,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 28,
+      "position": [
+        0.045,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 29,
+      "position": [
+        0.055,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 30,
+      "position": [
+        0.065,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 31,
+      "position": [
+        0.075,
+        -0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 32,
+      "position": [
+        -0.075,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 33,
+      "position": [
+        -0.065,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 34,
+      "position": [
+        -0.055,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 35,
+      "position": [
+        -0.045,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 36,
+      "position": [
+        -0.035,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 37,
+      "position": [
+        -0.025,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 38,
+      "position": [
+        -0.015,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 39,
+      "position": [
+        -0.005,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 40,
+      "position": [
+        0.005,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 41,
+      "position": [
+        0.015,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 42,
+      "position": [
+        0.025,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 43,
+      "position": [
+        0.035,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 44,
+      "position": [
+        0.045,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 45,
+      "position": [
+        0.055,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 46,
+      "position": [
+        0.065,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 47,
+      "position": [
+        0.075,
+        -0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 48,
+      "position": [
+        -0.075,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 49,
+      "position": [
+        -0.065,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 50,
+      "position": [
+        -0.055,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 51,
+      "position": [
+        -0.045,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 52,
+      "position": [
+        -0.035,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 53,
+      "position": [
+        -0.025,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 54,
+      "position": [
+        -0.015,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 55,
+      "position": [
+        -0.005,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 56,
+      "position": [
+        0.005,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 57,
+      "position": [
+        0.015,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 58,
+      "position": [
+        0.025,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 59,
+      "position": [
+        0.035,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 60,
+      "position": [
+        0.045,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 61,
+      "position": [
+        0.055,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 62,
+      "position": [
+        0.065,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 63,
+      "position": [
+        0.075,
+        -0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 64,
+      "position": [
+        -0.075,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 65,
+      "position": [
+        -0.065,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 66,
+      "position": [
+        -0.055,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 67,
+      "position": [
+        -0.045,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 68,
+      "position": [
+        -0.035,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 69,
+      "position": [
+        -0.025,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 70,
+      "position": [
+        -0.015,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 71,
+      "position": [
+        -0.005,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 72,
+      "position": [
+        0.005,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 73,
+      "position": [
+        0.015,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 74,
+      "position": [
+        0.025,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 75,
+      "position": [
+        0.035,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 76,
+      "position": [
+        0.045,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 77,
+      "position": [
+        0.055,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 78,
+      "position": [
+        0.065,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 79,
+      "position": [
+        0.075,
+        -0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 80,
+      "position": [
+        -0.075,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 81,
+      "position": [
+        -0.065,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 82,
+      "position": [
+        -0.055,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 83,
+      "position": [
+        -0.045,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 84,
+      "position": [
+        -0.035,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 85,
+      "position": [
+        -0.025,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 86,
+      "position": [
+        -0.015,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 87,
+      "position": [
+        -0.005,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 88,
+      "position": [
+        0.005,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 89,
+      "position": [
+        0.015,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 90,
+      "position": [
+        0.025,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 91,
+      "position": [
+        0.035,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 92,
+      "position": [
+        0.045,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 93,
+      "position": [
+        0.055,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 94,
+      "position": [
+        0.065,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 95,
+      "position": [
+        0.075,
+        -0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 96,
+      "position": [
+        -0.075,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 97,
+      "position": [
+        -0.065,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 98,
+      "position": [
+        -0.055,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 99,
+      "position": [
+        -0.045,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 100,
+      "position": [
+        -0.035,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 101,
+      "position": [
+        -0.025,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 102,
+      "position": [
+        -0.015,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 103,
+      "position": [
+        -0.005,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 104,
+      "position": [
+        0.005,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 105,
+      "position": [
+        0.015,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 106,
+      "position": [
+        0.025,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 107,
+      "position": [
+        0.035,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 108,
+      "position": [
+        0.045,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 109,
+      "position": [
+        0.055,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 110,
+      "position": [
+        0.065,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 111,
+      "position": [
+        0.075,
+        -0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 112,
+      "position": [
+        -0.075,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 113,
+      "position": [
+        -0.065,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 114,
+      "position": [
+        -0.055,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 115,
+      "position": [
+        -0.045,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 116,
+      "position": [
+        -0.035,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 117,
+      "position": [
+        -0.025,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 118,
+      "position": [
+        -0.015,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 119,
+      "position": [
+        -0.005,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 120,
+      "position": [
+        0.005,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 121,
+      "position": [
+        0.015,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 122,
+      "position": [
+        0.025,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 123,
+      "position": [
+        0.035,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 124,
+      "position": [
+        0.045,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 125,
+      "position": [
+        0.055,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 126,
+      "position": [
+        0.065,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 127,
+      "position": [
+        0.075,
+        -0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 128,
+      "position": [
+        -0.075,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 129,
+      "position": [
+        -0.065,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 130,
+      "position": [
+        -0.055,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 131,
+      "position": [
+        -0.045,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 132,
+      "position": [
+        -0.035,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 133,
+      "position": [
+        -0.025,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 134,
+      "position": [
+        -0.015,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 135,
+      "position": [
+        -0.005,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 136,
+      "position": [
+        0.005,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 137,
+      "position": [
+        0.015,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 138,
+      "position": [
+        0.025,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 139,
+      "position": [
+        0.035,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 140,
+      "position": [
+        0.045,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 141,
+      "position": [
+        0.055,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 142,
+      "position": [
+        0.065,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 143,
+      "position": [
+        0.075,
+        0.005,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 144,
+      "position": [
+        -0.075,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 145,
+      "position": [
+        -0.065,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 146,
+      "position": [
+        -0.055,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 147,
+      "position": [
+        -0.045,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 148,
+      "position": [
+        -0.035,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 149,
+      "position": [
+        -0.025,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 150,
+      "position": [
+        -0.015,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 151,
+      "position": [
+        -0.005,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 152,
+      "position": [
+        0.005,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 153,
+      "position": [
+        0.015,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 154,
+      "position": [
+        0.025,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 155,
+      "position": [
+        0.035,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 156,
+      "position": [
+        0.045,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 157,
+      "position": [
+        0.055,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 158,
+      "position": [
+        0.065,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 159,
+      "position": [
+        0.075,
+        0.015,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 160,
+      "position": [
+        -0.075,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 161,
+      "position": [
+        -0.065,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 162,
+      "position": [
+        -0.055,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 163,
+      "position": [
+        -0.045,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 164,
+      "position": [
+        -0.035,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 165,
+      "position": [
+        -0.025,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 166,
+      "position": [
+        -0.015,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 167,
+      "position": [
+        -0.005,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 168,
+      "position": [
+        0.005,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 169,
+      "position": [
+        0.015,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 170,
+      "position": [
+        0.025,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 171,
+      "position": [
+        0.035,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 172,
+      "position": [
+        0.045,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 173,
+      "position": [
+        0.055,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 174,
+      "position": [
+        0.065,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 175,
+      "position": [
+        0.075,
+        0.025,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 176,
+      "position": [
+        -0.075,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 177,
+      "position": [
+        -0.065,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 178,
+      "position": [
+        -0.055,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 179,
+      "position": [
+        -0.045,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 180,
+      "position": [
+        -0.035,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 181,
+      "position": [
+        -0.025,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 182,
+      "position": [
+        -0.015,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 183,
+      "position": [
+        -0.005,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 184,
+      "position": [
+        0.005,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 185,
+      "position": [
+        0.015,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 186,
+      "position": [
+        0.025,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 187,
+      "position": [
+        0.035,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 188,
+      "position": [
+        0.045,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 189,
+      "position": [
+        0.055,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 190,
+      "position": [
+        0.065,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 191,
+      "position": [
+        0.075,
+        0.035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 192,
+      "position": [
+        -0.075,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 193,
+      "position": [
+        -0.065,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 194,
+      "position": [
+        -0.055,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 195,
+      "position": [
+        -0.045,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 196,
+      "position": [
+        -0.035,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 197,
+      "position": [
+        -0.025,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 198,
+      "position": [
+        -0.015,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 199,
+      "position": [
+        -0.005,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 200,
+      "position": [
+        0.005,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 201,
+      "position": [
+        0.015,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 202,
+      "position": [
+        0.025,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 203,
+      "position": [
+        0.035,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 204,
+      "position": [
+        0.045,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 205,
+      "position": [
+        0.055,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 206,
+      "position": [
+        0.065,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 207,
+      "position": [
+        0.075,
+        0.045,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 208,
+      "position": [
+        -0.075,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 209,
+      "position": [
+        -0.065,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 210,
+      "position": [
+        -0.055,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 211,
+      "position": [
+        -0.045,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 212,
+      "position": [
+        -0.035,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 213,
+      "position": [
+        -0.025,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 214,
+      "position": [
+        -0.015,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 215,
+      "position": [
+        -0.005,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 216,
+      "position": [
+        0.005,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 217,
+      "position": [
+        0.015,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 218,
+      "position": [
+        0.025,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 219,
+      "position": [
+        0.035,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 220,
+      "position": [
+        0.045,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 221,
+      "position": [
+        0.055,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 222,
+      "position": [
+        0.065,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 223,
+      "position": [
+        0.075,
+        0.055,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 224,
+      "position": [
+        -0.075,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 225,
+      "position": [
+        -0.065,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 226,
+      "position": [
+        -0.055,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 227,
+      "position": [
+        -0.045,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 228,
+      "position": [
+        -0.035,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 229,
+      "position": [
+        -0.025,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 230,
+      "position": [
+        -0.015,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 231,
+      "position": [
+        -0.005,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 232,
+      "position": [
+        0.005,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 233,
+      "position": [
+        0.015,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 234,
+      "position": [
+        0.025,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 235,
+      "position": [
+        0.035,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 236,
+      "position": [
+        0.045,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 237,
+      "position": [
+        0.055,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 238,
+      "position": [
+        0.065,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 239,
+      "position": [
+        0.075,
+        0.065,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 240,
+      "position": [
+        -0.075,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 241,
+      "position": [
+        -0.065,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 242,
+      "position": [
+        -0.055,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 243,
+      "position": [
+        -0.045,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 244,
+      "position": [
+        -0.035,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 245,
+      "position": [
+        -0.025,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 246,
+      "position": [
+        -0.015,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 247,
+      "position": [
+        -0.005,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 248,
+      "position": [
+        0.005,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 249,
+      "position": [
+        0.015,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 250,
+      "position": [
+        0.025,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 251,
+      "position": [
+        0.035,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 252,
+      "position": [
+        0.045,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 253,
+      "position": [
+        0.055,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 254,
+      "position": [
+        0.065,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    },
+    {
+      "id": 255,
+      "position": [
+        0.075,
+        0.075,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "radius": 0.00495,
+      "frequency": 40000.0,
+      "amplitude": 1.0,
+      "phase": 0.0,
+      "directivity_model": "ma40s4s",
+      "enabled": true
+    }
+  ]
+}

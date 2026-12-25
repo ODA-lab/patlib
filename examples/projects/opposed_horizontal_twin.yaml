@@ -1,0 +1,22 @@
+# 横置き対向 16×16×2（音軸 x、重力 −z）+ twin trap（分割面の法線 +y）
+# 実行: python -m examples.phase0_demo --project examples/projects/opposed_horizontal_twin.yaml
+version: 1
+array: arrays/opposed_16x16_horizontal.json
+medium:
+  temperature: 20.0
+  humidity: 50.0
+particle:
+  radius: 0.0005
+  density: 998.0
+grid:
+  bounds: [[-0.08, 0.08], [-0.08, 0.08], [0.005, 0.165]]
+  low_divisions: [32, 32, 32]
+  high_divisions: [96, 96, 96]
+algorithm:
+  name: twin
+  params:
+    targets: [[0.0, 0.0, 0.085]]
+    angle: 1.5707963
+solver:
+  precision: single
+output: fields/opposed_horizontal_twin.zarr

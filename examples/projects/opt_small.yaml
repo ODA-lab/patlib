@@ -1,0 +1,23 @@
+# 縮小環境（最適化ループ用、小田先生との対話 2026-08-21 決定 6 / 宿題 4）
+# 実寸（対向 16×16・面間 170 mm・領域 160 mm）の 1/2 スケール。解像度 8³ / 16³ で秒単位の反復を狙う。
+# 実行: patlib simulate examples/projects/opt_small.yaml
+version: 1
+array: arrays/opposed_8x8.json      # 対向 8×8、ピッチ 10 mm、面間 85 mm（128 素子）
+medium:
+  temperature: 20.0
+  humidity: 50.0
+  absorption_enabled: true
+particle:
+  radius: 0.0005     # 0.5 mm（λ/10 以下。Gor'kov 近似内）
+  density: 998.0
+grid:
+  bounds: [[-0.04, 0.04], [-0.04, 0.04], [0.0025, 0.0825]]
+  low_divisions: [8, 8, 8]
+  high_divisions: [16, 16, 16]
+algorithm:
+  name: focus
+  params:
+    targets: [[0.0, 0.0, 0.0425]]   # 面間の中点
+solver:
+  precision: single
+output: fields/opt_small.zarr

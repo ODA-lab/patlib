@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patlib"
+version = "1.0.0"
+description = "Simulation library for airborne ultrasound phased arrays: acoustic fields, Gor'kov potential, radiation force, trap stiffness and escape barrier"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "Hiroki Kawahara"}]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "jax>=0.4.30",
+    "pydantic>=2.7",
+    "pyvista>=0.44",
+    "xarray>=2024.6",
+    "zarr>=2.18",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+patlib = "patlib.cli.main:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    # VTK 内部の NumPy 2.5 非推奨 API 使用（上流起因、patlib のコードでは発生しない）
+    "ignore:Setting the shape on a NumPy array has been deprecated:DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]

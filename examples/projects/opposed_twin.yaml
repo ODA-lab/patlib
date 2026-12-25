@@ -1,0 +1,23 @@
+# 対向 16×16×2 アレイ + Twin trap のサンプルプロジェクト（定在波トラップ）
+# 実行: patlib simulate examples/projects/opposed_twin.yaml
+#       patlib render examples/projects/fields/opposed_twin.zarr
+version: 1
+array: arrays/opposed_16x16.json
+medium:
+  temperature: 20.0
+  humidity: 50.0
+  absorption_enabled: true
+particle:
+  radius: 0.0005     # 0.5 mm 水滴相当
+  density: 998.0
+grid:
+  bounds: [[-0.08, 0.08], [-0.08, 0.08], [0.005, 0.165]]
+  low_divisions: [32, 32, 32]
+  high_divisions: [96, 96, 96]
+algorithm:
+  name: twin
+  params:
+    targets: [[0.0, 0.0, 0.085]]
+solver:
+  precision: single
+output: fields/opposed_twin.zarr
